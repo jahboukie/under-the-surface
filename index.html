@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Under The Surface — AI-Readiness Assessment Engine</title>
+  <meta name="description"
+    content="See what AI really means for your workforce. Analyze any job function against AI automation feasibility with the 4-pillar scoring model." />
+  <meta property="og:title" content="Under The Surface — AI-Readiness Assessment Engine" />
+  <meta property="og:description"
+    content="Deterministic AI-readiness scoring for every job function in your organization." />
+  <meta property="og:type" content="website" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧊</text></svg>" />
+  <link rel="stylesheet" href="/src/styles/design-system.css" />
+</head>
+
+<body>
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loading-overlay">
+    <div class="loading-spinner"></div>
+    <div class="loading-text">Initializing scoring engine...</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-brand" id="nav-home">
+      <svg class="navbar-logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="iceberg-grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#00D4FF" />
+            <stop offset="100%" stop-color="#0094B3" />
+          </linearGradient>
+        </defs>
+        <path d="M16 2 L26 14 L28 14 L24 28 L8 28 L4 14 L6 14 Z" fill="url(#iceberg-grad)" opacity="0.9" />
+        <line x1="2" y1="14" x2="30" y2="14" stroke="#00D4FF" stroke-width="1.5" opacity="0.5" />
+      </svg>
+      <span class="navbar-title">Under The Surface</span>
+      <span class="navbar-subtitle">AI-Readiness Engine</span>
+    </div>
+    <div class="navbar-actions" id="navbar-actions"></div>
+  </nav>
+
+  <!-- App Root -->
+  <div id="app"></div>
+
+  <!-- sql.js loader -->
+  <script src="https://sql.js.org/dist/sql-wasm.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
